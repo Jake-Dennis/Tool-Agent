@@ -81,6 +81,7 @@ Before using any GitNexus or Graphify tool, verify it is available:
 - **GitNexus MCP tools** — try running `impact()` or `context()`. If the tool is missing, run `scripts/setup.ps1` to install.
 - **Graphify CLI** — run `graphify --version`. If not found, run `uv tool install graphifyy`.
 - **Knowledge graph** — check `graphify-out/graph.json` exists. If not, run `graphify update .` (code-only, no API needed).
+- **Auto-update** — run `scripts/reindex.ps1` periodically (or `/reindex`). It checks for newer versions of both tools and upgrades automatically.
 
 <!-- graphify:start -->
 # Graphify — Knowledge Graph
