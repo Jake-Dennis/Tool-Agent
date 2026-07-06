@@ -4,7 +4,6 @@
     "orchestrator": {
       "description": "Coordinates complex multi-step tasks across the codebase. Delegates to reviewer, tester, and writer sub-agents. Uses GitNexus for code intelligence and Graphify for knowledge-graph queries.",
       "mode": "all",
-      "model": "anthropic/claude-sonnet-4-6",
       "permission": {
         "read": "allow",
         "edit": "allow",
@@ -16,7 +15,6 @@
     "reviewer": {
       "description": "Reviews code changes for style, bugs, and best practices.",
       "mode": "subagent",
-      "model": "anthropic/claude-sonnet-4-6",
       "permission": {
         "read": "allow",
         "grep": "allow",
@@ -26,7 +24,6 @@
     "tester": {
       "description": "Writes and runs tests for the codebase.",
       "mode": "subagent",
-      "model": "anthropic/claude-sonnet-4-6",
       "permission": {
         "read": "allow",
         "edit": "allow",
@@ -37,29 +34,11 @@
     "writer": {
       "description": "Writes and updates documentation based on code changes.",
       "mode": "subagent",
-      "model": "anthropic/claude-sonnet-4-6",
       "permission": {
         "read": "allow",
         "edit": "allow",
         "grep": "allow"
       }
-    }
-  },
-  "command": {
-    "setup": {
-      "description": "One-time project setup for fresh clones — installs GitNexus and Graphify, indexes the project."
-    },
-    "graph": {
-      "description": "Query the knowledge graph. Example: /graph path Auth Database"
-    },
-    "reindex": {
-      "description": "Reindex both GitNexus and Graphify for the current project. Auto-installs missing tools."
-    }
-  },
-  "permission": {
-    "external_directory": {
-      "scripts/**": "allow",
-      "docs/**": "allow"
     }
   }
 }
