@@ -1,0 +1,17 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "agent": {
+    "orchestrator": {
+      "description": "Coordinates complex multi-step tasks across the codebase.",
+      "mode": "subagent",
+      "model": "anthropic/claude-sonnet-4-6",
+      "permission": {
+        "read": "allow",
+        "edit": "allow",
+        "bash": "ask",
+        "grep": "allow"
+      },
+      "prompt": "You are an orchestrator agent responsible for decomposing complex tasks into subtasks and delegating them to specialized agents. You coordinate work across the codebase, track progress, and assemble final results. Be thorough and methodical."
+    }
+  }
+}
