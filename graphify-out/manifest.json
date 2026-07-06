@@ -1,0 +1,72 @@
+{
+  "C:\\Users\\JakeP\\Documents\\GitHub\\Tool-Agent\\opencode.json": {
+    "mtime": 1783359268.369205,
+    "ast_hash": "6b8b80b82c3fe413ff9ea7b21bd0e06b",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\JakeP\\Documents\\GitHub\\Tool-Agent\\.gitnexus\\gitnexus.json": {
+    "mtime": 1783358571.1875083,
+    "ast_hash": "ab6ad32cb3f02a0f7f19efc294f41a76",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\JakeP\\Documents\\GitHub\\Tool-Agent\\.gitnexus\\meta.json": {
+    "mtime": 1783358571.1875083,
+    "ast_hash": "ab6ad32cb3f02a0f7f19efc294f41a76",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\JakeP\\Documents\\GitHub\\Tool-Agent\\.gitnexus\\parse-cache\\index.json": {
+    "mtime": 1783358571.1904054,
+    "ast_hash": "4e149d66420b786ebec2cbefbbe5392c",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\JakeP\\Documents\\GitHub\\Tool-Agent\\.opencode\\opencode.json": {
+    "mtime": 1783358857.1719122,
+    "ast_hash": "1efe24ecf938911d4f23e4b1c6ec91f7",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\JakeP\\Documents\\GitHub\\Tool-Agent\\.opencode\\plugins\\graphify.js": {
+    "mtime": 1783358537.098139,
+    "ast_hash": "32b67963417a30cb80544e0b2a56a98d",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\JakeP\\Documents\\GitHub\\Tool-Agent\\AGENTS.md": {
+    "mtime": 1783358656.8164978,
+    "ast_hash": "295db2dee14f367e15566202faf2e7fe",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\JakeP\\Documents\\GitHub\\Tool-Agent\\CLAUDE.md": {
+    "mtime": 1783358571.2546408,
+    "ast_hash": "e346af052b6c886d88d8914f2a1f7e4a",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\JakeP\\Documents\\GitHub\\Tool-Agent\\.claude\\skills\\gitnexus\\gitnexus-cli\\SKILL.md": {
+    "mtime": 1783358571.2694583,
+    "ast_hash": "77da703128a8f2f84ab1367f9bb60d09",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\JakeP\\Documents\\GitHub\\Tool-Agent\\.claude\\skills\\gitnexus\\gitnexus-debugging\\SKILL.md": {
+    "mtime": 1783358571.2583506,
+    "ast_hash": "c7284b8f06cb8323f572564363df59e2",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\JakeP\\Documents\\GitHub\\Tool-Agent\\.claude\\skills\\gitnexus\\gitnexus-exploring\\SKILL.md": {
+    "mtime": 1783358571.2578464,
+    "ast_hash": "680f3e0bef0d75b4e82b461715213126",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\JakeP\\Documents\\GitHub\\Tool-Agent\\.claude\\skills\\gitnexus\\gitnexus-guide\\SKILL.md": {
+    "mtime": 1783358571.2679467,
+    "ast_hash": "51eee64e023b05990b57ea22eac4957d",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\JakeP\\Documents\\GitHub\\Tool-Agent\\.claude\\skills\\gitnexus\\gitnexus-impact-analysis\\SKILL.md": {
+    "mtime": 1783358571.2653813,
+    "ast_hash": "f8b8d25ad42baa867a37791ee09f106e",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\JakeP\\Documents\\GitHub\\Tool-Agent\\.claude\\skills\\gitnexus\\gitnexus-refactoring\\SKILL.md": {
+    "mtime": 1783358571.2674422,
+    "ast_hash": "4d0bf7aa2b876bd4318add73d5e4918e",
+    "semantic_hash": ""
+  }
+}

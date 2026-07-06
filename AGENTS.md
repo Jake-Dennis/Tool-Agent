@@ -1,7 +1,7 @@
 <!-- gitnexus:start -->
 # GitNexus — Code Intelligence
 
-This project is indexed by GitNexus as **Tool-Agent** (1 symbols, 0 relationships, 0 execution flows). Use the GitNexus MCP tools to understand code, assess impact, and navigate safely.
+This project is indexed by GitNexus as **Tool-Agent** (66 symbols, 61 relationships, 0 execution flows). Use the GitNexus MCP tools to understand code, assess impact, and navigate safely.
 
 > Index stale? Run `node .gitnexus/run.cjs analyze` from the project root — it auto-selects an available runner. No `.gitnexus/run.cjs` yet? `npx gitnexus analyze` (npm 11 crash → `npm i -g gitnexus`; #1939).
 
@@ -43,6 +43,37 @@ This project is indexed by GitNexus as **Tool-Agent** (1 symbols, 0 relationship
 
 <!-- gitnexus:end -->
 
+# Tool-Agent — Agent & Skill Cross-Reference
+
+This project has a team of agents and a set of skills that work together:
+
+## Agents (defined in `opencode.json` and `.opencode/agents/`)
+
+| Agent | File | Purpose |
+|-------|------|---------|
+| **orchestrator** | `opencode.json` | Decomposes tasks, delegates to sub-agents, tracks progress |
+| **reviewer** | `.opencode/agents/reviewer.md` | Code review (style, bugs, edge cases) |
+| **tester** | `.opencode/agents/tester.md` | Write and run tests |
+| **writer** | `.opencode/agents/writer.md` | Write and update documentation |
+
+## Skills (from `.claude/skills/gitnexus/`)
+
+| Skill | Used By | When |
+|-------|---------|------|
+| `gitnexus-exploring` | orchestrator, reviewer | Understanding unfamiliar code |
+| `gitnexus-impact-analysis` | orchestrator, reviewer | Before any edit — check blast radius |
+| `gitnexus-debugging` | orchestrator, tester | Tracing bugs through call chains |
+| `gitnexus-refactoring` | orchestrator | Safe rename/extract/refactor |
+| `gitnexus-guide` | all | Tool/resource/schema reference |
+| `gitnexus-cli` | all | Running analyze/status/clean |
+
+## Commands (from `.opencode/commands/`)
+
+| Command | Usage | What it does |
+|---------|-------|-------------|
+| `/reindex` | `opencode run reindex` | Reindex both GitNexus and Graphify |
+| `/graph` | `opencode run graph "query"` | Query the knowledge graph |
+
 <!-- graphify:start -->
 # Graphify — Knowledge Graph
 
@@ -59,5 +90,14 @@ This project may have a knowledge graph at `graphify-out/graph.json` (built via 
 
 - NEVER grep for concepts across many files when `graphify query` can return a scoped subgraph in one call.
 - NEVER read individual files one by one for architecture understanding — consult the graph first.
+
+## Cross-Links
+
+The Graphify knowledge graph (`graphify-out/graph.json`) is referenced by:
+- **AGENTS.md** — this file (the Graphify section you're reading now)
+- **orchestrator agent** (opencode.json) — uses graphify for architecture questions
+- **writer agent** (`.opencode/agents/writer.md`) — uses graphify for doc relationship discovery
+
+To rebuild after code changes: `graphify update .` or `git commit` (auto via post-commit hook).
 
 <!-- graphify:end -->

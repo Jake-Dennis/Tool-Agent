@@ -1,0 +1,3386 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "label": "opencode.json",
+      "file_type": "code",
+      "source_file": "opencode.json",
+      "source_location": "L1",
+      "id": "opencode_json",
+      "community": 8,
+      "norm_label": "opencode.json"
+    },
+    {
+      "label": "$schema",
+      "file_type": "code",
+      "source_file": "opencode.json",
+      "source_location": "L2",
+      "id": "tool_agent_opencode_schema",
+      "community": 8,
+      "norm_label": "$schema"
+    },
+    {
+      "label": "agent",
+      "file_type": "code",
+      "source_file": "opencode.json",
+      "source_location": "L3",
+      "id": "tool_agent_opencode_agent",
+      "community": 8,
+      "norm_label": "agent"
+    },
+    {
+      "label": "orchestrator",
+      "file_type": "code",
+      "source_file": "opencode.json",
+      "source_location": "L4",
+      "id": "tool_agent_opencode_agent_orchestrator",
+      "community": 8,
+      "norm_label": "orchestrator"
+    },
+    {
+      "label": "description",
+      "file_type": "code",
+      "source_file": "opencode.json",
+      "source_location": "L5",
+      "id": "tool_agent_opencode_orchestrator_description",
+      "community": 8,
+      "norm_label": "description"
+    },
+    {
+      "label": "mode",
+      "file_type": "code",
+      "source_file": "opencode.json",
+      "source_location": "L6",
+      "id": "tool_agent_opencode_orchestrator_mode",
+      "community": 8,
+      "norm_label": "mode"
+    },
+    {
+      "label": "model",
+      "file_type": "code",
+      "source_file": "opencode.json",
+      "source_location": "L7",
+      "id": "tool_agent_opencode_orchestrator_model",
+      "community": 8,
+      "norm_label": "model"
+    },
+    {
+      "label": "permission",
+      "file_type": "code",
+      "source_file": "opencode.json",
+      "source_location": "L8",
+      "id": "tool_agent_opencode_orchestrator_permission",
+      "community": 8,
+      "norm_label": "permission"
+    },
+    {
+      "label": "read",
+      "file_type": "code",
+      "source_file": "opencode.json",
+      "source_location": "L9",
+      "id": "tool_agent_opencode_permission_read",
+      "community": 8,
+      "norm_label": "read"
+    },
+    {
+      "label": "edit",
+      "file_type": "code",
+      "source_file": "opencode.json",
+      "source_location": "L10",
+      "id": "tool_agent_opencode_permission_edit",
+      "community": 8,
+      "norm_label": "edit"
+    },
+    {
+      "label": "bash",
+      "file_type": "code",
+      "source_file": "opencode.json",
+      "source_location": "L11",
+      "id": "tool_agent_opencode_permission_bash",
+      "community": 8,
+      "norm_label": "bash"
+    },
+    {
+      "label": "grep",
+      "file_type": "code",
+      "source_file": "opencode.json",
+      "source_location": "L12",
+      "id": "tool_agent_opencode_permission_grep",
+      "community": 8,
+      "norm_label": "grep"
+    },
+    {
+      "label": "prompt",
+      "file_type": "code",
+      "source_file": "opencode.json",
+      "source_location": "L14",
+      "id": "tool_agent_opencode_orchestrator_prompt",
+      "community": 8,
+      "norm_label": "prompt"
+    },
+    {
+      "label": "gitnexus.json",
+      "file_type": "code",
+      "source_file": ".gitnexus/gitnexus.json",
+      "source_location": "L1",
+      "id": "gitnexus_gitnexus_json",
+      "community": 1,
+      "norm_label": "gitnexus.json"
+    },
+    {
+      "label": "repoPath",
+      "file_type": "code",
+      "source_file": ".gitnexus/gitnexus.json",
+      "source_location": "L2",
+      "id": "gitnexus_gitnexus_repopath",
+      "community": 1,
+      "norm_label": "repopath"
+    },
+    {
+      "label": "lastCommit",
+      "file_type": "code",
+      "source_file": ".gitnexus/gitnexus.json",
+      "source_location": "L3",
+      "id": "gitnexus_gitnexus_lastcommit",
+      "community": 1,
+      "norm_label": "lastcommit"
+    },
+    {
+      "label": "indexedAt",
+      "file_type": "code",
+      "source_file": ".gitnexus/gitnexus.json",
+      "source_location": "L4",
+      "id": "gitnexus_gitnexus_indexedat",
+      "community": 1,
+      "norm_label": "indexedat"
+    },
+    {
+      "label": "remoteUrl",
+      "file_type": "code",
+      "source_file": ".gitnexus/gitnexus.json",
+      "source_location": "L5",
+      "id": "gitnexus_gitnexus_remoteurl",
+      "community": 1,
+      "norm_label": "remoteurl"
+    },
+    {
+      "label": "stats",
+      "file_type": "code",
+      "source_file": ".gitnexus/gitnexus.json",
+      "source_location": "L6",
+      "id": "gitnexus_gitnexus_stats",
+      "community": 1,
+      "norm_label": "stats"
+    },
+    {
+      "label": "files",
+      "file_type": "code",
+      "source_file": ".gitnexus/gitnexus.json",
+      "source_location": "L7",
+      "id": "gitnexus_gitnexus_stats_files",
+      "community": 1,
+      "norm_label": "files"
+    },
+    {
+      "label": "nodes",
+      "file_type": "code",
+      "source_file": ".gitnexus/gitnexus.json",
+      "source_location": "L8",
+      "id": "gitnexus_gitnexus_stats_nodes",
+      "community": 1,
+      "norm_label": "nodes"
+    },
+    {
+      "label": "edges",
+      "file_type": "code",
+      "source_file": ".gitnexus/gitnexus.json",
+      "source_location": "L9",
+      "id": "gitnexus_gitnexus_stats_edges",
+      "community": 1,
+      "norm_label": "edges"
+    },
+    {
+      "label": "communities",
+      "file_type": "code",
+      "source_file": ".gitnexus/gitnexus.json",
+      "source_location": "L10",
+      "id": "gitnexus_gitnexus_stats_communities",
+      "community": 1,
+      "norm_label": "communities"
+    },
+    {
+      "label": "processes",
+      "file_type": "code",
+      "source_file": ".gitnexus/gitnexus.json",
+      "source_location": "L11",
+      "id": "gitnexus_gitnexus_stats_processes",
+      "community": 1,
+      "norm_label": "processes"
+    },
+    {
+      "label": "embeddings",
+      "file_type": "code",
+      "source_file": ".gitnexus/gitnexus.json",
+      "source_location": "L12",
+      "id": "gitnexus_gitnexus_stats_embeddings",
+      "community": 1,
+      "norm_label": "embeddings"
+    },
+    {
+      "label": "capabilities",
+      "file_type": "code",
+      "source_file": ".gitnexus/gitnexus.json",
+      "source_location": "L14",
+      "id": "gitnexus_gitnexus_capabilities",
+      "community": 9,
+      "norm_label": "capabilities"
+    },
+    {
+      "label": "graph",
+      "file_type": "code",
+      "source_file": ".gitnexus/gitnexus.json",
+      "source_location": "L15",
+      "id": "gitnexus_gitnexus_capabilities_graph",
+      "community": 9,
+      "norm_label": "graph"
+    },
+    {
+      "label": "provider",
+      "file_type": "code",
+      "source_file": ".gitnexus/gitnexus.json",
+      "source_location": "L16",
+      "id": "gitnexus_gitnexus_graph_provider",
+      "community": 9,
+      "norm_label": "provider"
+    },
+    {
+      "label": "status",
+      "file_type": "code",
+      "source_file": ".gitnexus/gitnexus.json",
+      "source_location": "L17",
+      "id": "gitnexus_gitnexus_graph_status",
+      "community": 9,
+      "norm_label": "status"
+    },
+    {
+      "label": "fts",
+      "file_type": "code",
+      "source_file": ".gitnexus/gitnexus.json",
+      "source_location": "L19",
+      "id": "gitnexus_gitnexus_capabilities_fts",
+      "community": 9,
+      "norm_label": "fts"
+    },
+    {
+      "label": "provider",
+      "file_type": "code",
+      "source_file": ".gitnexus/gitnexus.json",
+      "source_location": "L20",
+      "id": "gitnexus_gitnexus_fts_provider",
+      "community": 9,
+      "norm_label": "provider"
+    },
+    {
+      "label": "status",
+      "file_type": "code",
+      "source_file": ".gitnexus/gitnexus.json",
+      "source_location": "L21",
+      "id": "gitnexus_gitnexus_fts_status",
+      "community": 9,
+      "norm_label": "status"
+    },
+    {
+      "label": "vectorSearch",
+      "file_type": "code",
+      "source_file": ".gitnexus/gitnexus.json",
+      "source_location": "L23",
+      "id": "gitnexus_gitnexus_capabilities_vectorsearch",
+      "community": 9,
+      "norm_label": "vectorsearch"
+    },
+    {
+      "label": "provider",
+      "file_type": "code",
+      "source_file": ".gitnexus/gitnexus.json",
+      "source_location": "L24",
+      "id": "gitnexus_gitnexus_vectorsearch_provider",
+      "community": 9,
+      "norm_label": "provider"
+    },
+    {
+      "label": "status",
+      "file_type": "code",
+      "source_file": ".gitnexus/gitnexus.json",
+      "source_location": "L25",
+      "id": "gitnexus_gitnexus_vectorsearch_status",
+      "community": 9,
+      "norm_label": "status"
+    },
+    {
+      "label": "exactScanLimit",
+      "file_type": "code",
+      "source_file": ".gitnexus/gitnexus.json",
+      "source_location": "L26",
+      "id": "gitnexus_gitnexus_vectorsearch_exactscanlimit",
+      "community": 9,
+      "norm_label": "exactscanlimit"
+    },
+    {
+      "label": "reason",
+      "file_type": "code",
+      "source_file": ".gitnexus/gitnexus.json",
+      "source_location": "L27",
+      "id": "gitnexus_gitnexus_vectorsearch_reason",
+      "community": 9,
+      "norm_label": "reason"
+    },
+    {
+      "label": "schemaVersion",
+      "file_type": "code",
+      "source_file": ".gitnexus/gitnexus.json",
+      "source_location": "L30",
+      "id": "gitnexus_gitnexus_schemaversion",
+      "community": 1,
+      "norm_label": "schemaversion"
+    },
+    {
+      "label": "cjkSegmentation",
+      "file_type": "code",
+      "source_file": ".gitnexus/gitnexus.json",
+      "source_location": "L31",
+      "id": "gitnexus_gitnexus_cjksegmentation",
+      "community": 1,
+      "norm_label": "cjksegmentation"
+    },
+    {
+      "label": "fileHashes",
+      "file_type": "code",
+      "source_file": ".gitnexus/gitnexus.json",
+      "source_location": "L32",
+      "id": "gitnexus_gitnexus_filehashes",
+      "community": 1,
+      "norm_label": "filehashes"
+    },
+    {
+      "label": "opencode.json",
+      "file_type": "code",
+      "source_file": ".gitnexus/gitnexus.json",
+      "source_location": "L33",
+      "id": "gitnexus_gitnexus_filehashes_opencode_json",
+      "community": 1,
+      "norm_label": "opencode.json"
+    },
+    {
+      "label": "cacheKeys",
+      "file_type": "code",
+      "source_file": ".gitnexus/gitnexus.json",
+      "source_location": "L35",
+      "id": "gitnexus_gitnexus_cachekeys",
+      "community": 1,
+      "norm_label": "cachekeys"
+    },
+    {
+      "label": "meta.json",
+      "file_type": "code",
+      "source_file": ".gitnexus/meta.json",
+      "source_location": "L1",
+      "id": "gitnexus_meta_json",
+      "community": 2,
+      "norm_label": "meta.json"
+    },
+    {
+      "label": "repoPath",
+      "file_type": "code",
+      "source_file": ".gitnexus/meta.json",
+      "source_location": "L2",
+      "id": "gitnexus_meta_repopath",
+      "community": 2,
+      "norm_label": "repopath"
+    },
+    {
+      "label": "lastCommit",
+      "file_type": "code",
+      "source_file": ".gitnexus/meta.json",
+      "source_location": "L3",
+      "id": "gitnexus_meta_lastcommit",
+      "community": 2,
+      "norm_label": "lastcommit"
+    },
+    {
+      "label": "indexedAt",
+      "file_type": "code",
+      "source_file": ".gitnexus/meta.json",
+      "source_location": "L4",
+      "id": "gitnexus_meta_indexedat",
+      "community": 2,
+      "norm_label": "indexedat"
+    },
+    {
+      "label": "remoteUrl",
+      "file_type": "code",
+      "source_file": ".gitnexus/meta.json",
+      "source_location": "L5",
+      "id": "gitnexus_meta_remoteurl",
+      "community": 2,
+      "norm_label": "remoteurl"
+    },
+    {
+      "label": "stats",
+      "file_type": "code",
+      "source_file": ".gitnexus/meta.json",
+      "source_location": "L6",
+      "id": "gitnexus_meta_stats",
+      "community": 2,
+      "norm_label": "stats"
+    },
+    {
+      "label": "files",
+      "file_type": "code",
+      "source_file": ".gitnexus/meta.json",
+      "source_location": "L7",
+      "id": "gitnexus_meta_stats_files",
+      "community": 2,
+      "norm_label": "files"
+    },
+    {
+      "label": "nodes",
+      "file_type": "code",
+      "source_file": ".gitnexus/meta.json",
+      "source_location": "L8",
+      "id": "gitnexus_meta_stats_nodes",
+      "community": 2,
+      "norm_label": "nodes"
+    },
+    {
+      "label": "edges",
+      "file_type": "code",
+      "source_file": ".gitnexus/meta.json",
+      "source_location": "L9",
+      "id": "gitnexus_meta_stats_edges",
+      "community": 2,
+      "norm_label": "edges"
+    },
+    {
+      "label": "communities",
+      "file_type": "code",
+      "source_file": ".gitnexus/meta.json",
+      "source_location": "L10",
+      "id": "gitnexus_meta_stats_communities",
+      "community": 2,
+      "norm_label": "communities"
+    },
+    {
+      "label": "processes",
+      "file_type": "code",
+      "source_file": ".gitnexus/meta.json",
+      "source_location": "L11",
+      "id": "gitnexus_meta_stats_processes",
+      "community": 2,
+      "norm_label": "processes"
+    },
+    {
+      "label": "embeddings",
+      "file_type": "code",
+      "source_file": ".gitnexus/meta.json",
+      "source_location": "L12",
+      "id": "gitnexus_meta_stats_embeddings",
+      "community": 2,
+      "norm_label": "embeddings"
+    },
+    {
+      "label": "capabilities",
+      "file_type": "code",
+      "source_file": ".gitnexus/meta.json",
+      "source_location": "L14",
+      "id": "gitnexus_meta_capabilities",
+      "community": 10,
+      "norm_label": "capabilities"
+    },
+    {
+      "label": "graph",
+      "file_type": "code",
+      "source_file": ".gitnexus/meta.json",
+      "source_location": "L15",
+      "id": "gitnexus_meta_capabilities_graph",
+      "community": 10,
+      "norm_label": "graph"
+    },
+    {
+      "label": "provider",
+      "file_type": "code",
+      "source_file": ".gitnexus/meta.json",
+      "source_location": "L16",
+      "id": "gitnexus_meta_graph_provider",
+      "community": 10,
+      "norm_label": "provider"
+    },
+    {
+      "label": "status",
+      "file_type": "code",
+      "source_file": ".gitnexus/meta.json",
+      "source_location": "L17",
+      "id": "gitnexus_meta_graph_status",
+      "community": 10,
+      "norm_label": "status"
+    },
+    {
+      "label": "fts",
+      "file_type": "code",
+      "source_file": ".gitnexus/meta.json",
+      "source_location": "L19",
+      "id": "gitnexus_meta_capabilities_fts",
+      "community": 10,
+      "norm_label": "fts"
+    },
+    {
+      "label": "provider",
+      "file_type": "code",
+      "source_file": ".gitnexus/meta.json",
+      "source_location": "L20",
+      "id": "gitnexus_meta_fts_provider",
+      "community": 10,
+      "norm_label": "provider"
+    },
+    {
+      "label": "status",
+      "file_type": "code",
+      "source_file": ".gitnexus/meta.json",
+      "source_location": "L21",
+      "id": "gitnexus_meta_fts_status",
+      "community": 10,
+      "norm_label": "status"
+    },
+    {
+      "label": "vectorSearch",
+      "file_type": "code",
+      "source_file": ".gitnexus/meta.json",
+      "source_location": "L23",
+      "id": "gitnexus_meta_capabilities_vectorsearch",
+      "community": 10,
+      "norm_label": "vectorsearch"
+    },
+    {
+      "label": "provider",
+      "file_type": "code",
+      "source_file": ".gitnexus/meta.json",
+      "source_location": "L24",
+      "id": "gitnexus_meta_vectorsearch_provider",
+      "community": 10,
+      "norm_label": "provider"
+    },
+    {
+      "label": "status",
+      "file_type": "code",
+      "source_file": ".gitnexus/meta.json",
+      "source_location": "L25",
+      "id": "gitnexus_meta_vectorsearch_status",
+      "community": 10,
+      "norm_label": "status"
+    },
+    {
+      "label": "exactScanLimit",
+      "file_type": "code",
+      "source_file": ".gitnexus/meta.json",
+      "source_location": "L26",
+      "id": "gitnexus_meta_vectorsearch_exactscanlimit",
+      "community": 10,
+      "norm_label": "exactscanlimit"
+    },
+    {
+      "label": "reason",
+      "file_type": "code",
+      "source_file": ".gitnexus/meta.json",
+      "source_location": "L27",
+      "id": "gitnexus_meta_vectorsearch_reason",
+      "community": 10,
+      "norm_label": "reason"
+    },
+    {
+      "label": "schemaVersion",
+      "file_type": "code",
+      "source_file": ".gitnexus/meta.json",
+      "source_location": "L30",
+      "id": "gitnexus_meta_schemaversion",
+      "community": 2,
+      "norm_label": "schemaversion"
+    },
+    {
+      "label": "cjkSegmentation",
+      "file_type": "code",
+      "source_file": ".gitnexus/meta.json",
+      "source_location": "L31",
+      "id": "gitnexus_meta_cjksegmentation",
+      "community": 2,
+      "norm_label": "cjksegmentation"
+    },
+    {
+      "label": "fileHashes",
+      "file_type": "code",
+      "source_file": ".gitnexus/meta.json",
+      "source_location": "L32",
+      "id": "gitnexus_meta_filehashes",
+      "community": 2,
+      "norm_label": "filehashes"
+    },
+    {
+      "label": "opencode.json",
+      "file_type": "code",
+      "source_file": ".gitnexus/meta.json",
+      "source_location": "L33",
+      "id": "gitnexus_meta_filehashes_opencode_json",
+      "community": 2,
+      "norm_label": "opencode.json"
+    },
+    {
+      "label": "cacheKeys",
+      "file_type": "code",
+      "source_file": ".gitnexus/meta.json",
+      "source_location": "L35",
+      "id": "gitnexus_meta_cachekeys",
+      "community": 2,
+      "norm_label": "cachekeys"
+    },
+    {
+      "label": "index.json",
+      "file_type": "code",
+      "source_file": ".gitnexus/parse-cache/index.json",
+      "source_location": "L1",
+      "id": "gitnexus_parse_cache_index_json",
+      "community": 13,
+      "norm_label": "index.json"
+    },
+    {
+      "label": "version",
+      "file_type": "code",
+      "source_file": ".gitnexus/parse-cache/index.json",
+      "source_location": "L1",
+      "id": "parse_cache_index_version",
+      "community": 13,
+      "norm_label": "version"
+    },
+    {
+      "label": "keys",
+      "file_type": "code",
+      "source_file": ".gitnexus/parse-cache/index.json",
+      "source_location": "L1",
+      "id": "parse_cache_index_keys",
+      "community": 13,
+      "norm_label": "keys"
+    },
+    {
+      "label": "opencode.json",
+      "file_type": "code",
+      "source_file": ".opencode/opencode.json",
+      "source_location": "L1",
+      "id": "opencode_opencode_json",
+      "community": 14,
+      "norm_label": "opencode.json"
+    },
+    {
+      "label": "$schema",
+      "file_type": "code",
+      "source_file": ".opencode/opencode.json",
+      "source_location": "L2",
+      "id": "opencode_opencode_schema",
+      "community": 14,
+      "norm_label": "$schema"
+    },
+    {
+      "label": "plugin",
+      "file_type": "code",
+      "source_file": ".opencode/opencode.json",
+      "source_location": "L3",
+      "id": "opencode_opencode_plugin",
+      "community": 14,
+      "norm_label": "plugin"
+    },
+    {
+      "label": "graphify.js",
+      "file_type": "code",
+      "source_file": ".opencode/plugins/graphify.js",
+      "source_location": "L1",
+      "id": "opencode_plugins_graphify_js",
+      "community": 15,
+      "norm_label": "graphify.js"
+    },
+    {
+      "label": "GraphifyPlugin()",
+      "file_type": "code",
+      "source_file": ".opencode/plugins/graphify.js",
+      "source_location": "L6",
+      "id": "plugins_graphify_graphifyplugin",
+      "community": 15,
+      "norm_label": "graphifyplugin()"
+    },
+    {
+      "label": "AGENTS.md",
+      "file_type": "document",
+      "source_file": "AGENTS.md",
+      "source_location": "L1",
+      "id": "agents_md",
+      "community": 11,
+      "norm_label": "agents.md"
+    },
+    {
+      "label": "GitNexus \u2014 Code Intelligence",
+      "file_type": "document",
+      "source_file": "AGENTS.md",
+      "source_location": "L2",
+      "id": "tool_agent_agents_gitnexus_code_intelligence",
+      "community": 11,
+      "norm_label": "gitnexus \u2014 code intelligence"
+    },
+    {
+      "label": "Always Do",
+      "file_type": "document",
+      "source_file": "AGENTS.md",
+      "source_location": "L8",
+      "id": "tool_agent_agents_always_do",
+      "community": 11,
+      "norm_label": "always do"
+    },
+    {
+      "label": "Never Do",
+      "file_type": "document",
+      "source_file": "AGENTS.md",
+      "source_location": "L17",
+      "id": "tool_agent_agents_never_do",
+      "community": 11,
+      "norm_label": "never do"
+    },
+    {
+      "label": "Resources",
+      "file_type": "document",
+      "source_file": "AGENTS.md",
+      "source_location": "L24",
+      "id": "tool_agent_agents_resources",
+      "community": 11,
+      "norm_label": "resources"
+    },
+    {
+      "label": "CLI",
+      "file_type": "document",
+      "source_file": "AGENTS.md",
+      "source_location": "L33",
+      "id": "tool_agent_agents_cli",
+      "community": 11,
+      "norm_label": "cli"
+    },
+    {
+      "label": "Graphify \u2014 Knowledge Graph",
+      "file_type": "document",
+      "source_file": "AGENTS.md",
+      "source_location": "L47",
+      "id": "tool_agent_agents_graphify_knowledge_graph",
+      "community": 11,
+      "norm_label": "graphify \u2014 knowledge graph"
+    },
+    {
+      "label": "Always Do",
+      "file_type": "document",
+      "source_file": "AGENTS.md",
+      "source_location": "L51",
+      "id": "tool_agent_agents_always_do_51",
+      "community": 11,
+      "norm_label": "always do"
+    },
+    {
+      "label": "Never Do",
+      "file_type": "document",
+      "source_file": "AGENTS.md",
+      "source_location": "L58",
+      "id": "tool_agent_agents_never_do_58",
+      "community": 11,
+      "norm_label": "never do"
+    },
+    {
+      "label": "CLAUDE.md",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "L1",
+      "id": "claude_md",
+      "community": 12,
+      "norm_label": "claude.md"
+    },
+    {
+      "label": "GitNexus \u2014 Code Intelligence",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "L2",
+      "id": "tool_agent_claude_gitnexus_code_intelligence",
+      "community": 12,
+      "norm_label": "gitnexus \u2014 code intelligence"
+    },
+    {
+      "label": "Always Do",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "L8",
+      "id": "tool_agent_claude_always_do",
+      "community": 12,
+      "norm_label": "always do"
+    },
+    {
+      "label": "Never Do",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "L17",
+      "id": "tool_agent_claude_never_do",
+      "community": 12,
+      "norm_label": "never do"
+    },
+    {
+      "label": "Resources",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "L24",
+      "id": "tool_agent_claude_resources",
+      "community": 12,
+      "norm_label": "resources"
+    },
+    {
+      "label": "CLI",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "L33",
+      "id": "tool_agent_claude_cli",
+      "community": 12,
+      "norm_label": "cli"
+    },
+    {
+      "label": "SKILL.md",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-cli/SKILL.md",
+      "source_location": "L1",
+      "id": "claude_skills_gitnexus_gitnexus_cli_skill_md",
+      "community": 3,
+      "norm_label": "skill.md"
+    },
+    {
+      "label": "GitNexus CLI Commands",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-cli/SKILL.md",
+      "source_location": "L6",
+      "id": "gitnexus_cli_skill_gitnexus_cli_commands",
+      "community": 3,
+      "norm_label": "gitnexus cli commands"
+    },
+    {
+      "label": "Commands",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-cli/SKILL.md",
+      "source_location": "L12",
+      "id": "gitnexus_cli_skill_commands",
+      "community": 3,
+      "norm_label": "commands"
+    },
+    {
+      "label": "analyze \u2014 Build or refresh the index",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-cli/SKILL.md",
+      "source_location": "L14",
+      "id": "gitnexus_cli_skill_analyze_build_or_refresh_the_index",
+      "community": 3,
+      "norm_label": "analyze \u2014 build or refresh the index"
+    },
+    {
+      "label": "code:bash (node .gitnexus/run.cjs analyze)",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-cli/SKILL.md",
+      "source_location": "L16",
+      "id": "gitnexus_cli_skill_codeblock_1",
+      "community": 3,
+      "norm_label": "code:bash (node .gitnexus/run.cjs analyze)"
+    },
+    {
+      "label": "status \u2014 Check index freshness",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-cli/SKILL.md",
+      "source_location": "L31",
+      "id": "gitnexus_cli_skill_status_check_index_freshness",
+      "community": 3,
+      "norm_label": "status \u2014 check index freshness"
+    },
+    {
+      "label": "code:bash (node .gitnexus/run.cjs status)",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-cli/SKILL.md",
+      "source_location": "L33",
+      "id": "gitnexus_cli_skill_codeblock_2",
+      "community": 3,
+      "norm_label": "code:bash (node .gitnexus/run.cjs status)"
+    },
+    {
+      "label": "clean \u2014 Delete the index",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-cli/SKILL.md",
+      "source_location": "L39",
+      "id": "gitnexus_cli_skill_clean_delete_the_index",
+      "community": 3,
+      "norm_label": "clean \u2014 delete the index"
+    },
+    {
+      "label": "code:bash (node .gitnexus/run.cjs clean)",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-cli/SKILL.md",
+      "source_location": "L41",
+      "id": "gitnexus_cli_skill_codeblock_3",
+      "community": 3,
+      "norm_label": "code:bash (node .gitnexus/run.cjs clean)"
+    },
+    {
+      "label": "wiki \u2014 Generate documentation from the graph",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-cli/SKILL.md",
+      "source_location": "L52",
+      "id": "gitnexus_cli_skill_wiki_generate_documentation_from_the_graph",
+      "community": 3,
+      "norm_label": "wiki \u2014 generate documentation from the graph"
+    },
+    {
+      "label": "code:bash (node .gitnexus/run.cjs wiki)",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-cli/SKILL.md",
+      "source_location": "L54",
+      "id": "gitnexus_cli_skill_codeblock_4",
+      "community": 3,
+      "norm_label": "code:bash (node .gitnexus/run.cjs wiki)"
+    },
+    {
+      "label": "list \u2014 Show all indexed repos",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-cli/SKILL.md",
+      "source_location": "L69",
+      "id": "gitnexus_cli_skill_list_show_all_indexed_repos",
+      "community": 3,
+      "norm_label": "list \u2014 show all indexed repos"
+    },
+    {
+      "label": "code:bash (node .gitnexus/run.cjs list)",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-cli/SKILL.md",
+      "source_location": "L71",
+      "id": "gitnexus_cli_skill_codeblock_5",
+      "community": 3,
+      "norm_label": "code:bash (node .gitnexus/run.cjs list)"
+    },
+    {
+      "label": "After Indexing",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-cli/SKILL.md",
+      "source_location": "L77",
+      "id": "gitnexus_cli_skill_after_indexing",
+      "community": 3,
+      "norm_label": "after indexing"
+    },
+    {
+      "label": "Troubleshooting",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-cli/SKILL.md",
+      "source_location": "L82",
+      "id": "gitnexus_cli_skill_troubleshooting",
+      "community": 3,
+      "norm_label": "troubleshooting"
+    },
+    {
+      "label": "SKILL.md",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-debugging/SKILL.md",
+      "source_location": "L1",
+      "id": "claude_skills_gitnexus_gitnexus_debugging_skill_md",
+      "community": 4,
+      "norm_label": "skill.md"
+    },
+    {
+      "label": "Debugging with GitNexus",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-debugging/SKILL.md",
+      "source_location": "L6",
+      "id": "gitnexus_debugging_skill_debugging_with_gitnexus",
+      "community": 4,
+      "norm_label": "debugging with gitnexus"
+    },
+    {
+      "label": "When to Use",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-debugging/SKILL.md",
+      "source_location": "L8",
+      "id": "gitnexus_debugging_skill_when_to_use",
+      "community": 4,
+      "norm_label": "when to use"
+    },
+    {
+      "label": "Workflow",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-debugging/SKILL.md",
+      "source_location": "L16",
+      "id": "gitnexus_debugging_skill_workflow",
+      "community": 4,
+      "norm_label": "workflow"
+    },
+    {
+      "label": "code:block1 (1. query({search_query: \"<error or symptom>\"})            \u2192 )",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-debugging/SKILL.md",
+      "source_location": "L18",
+      "id": "gitnexus_debugging_skill_codeblock_1",
+      "community": 4,
+      "norm_label": "code:block1 (1. query({search_query: \"<error or symptom>\"})            \u2192 )"
+    },
+    {
+      "label": "Checklist",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-debugging/SKILL.md",
+      "source_location": "L27",
+      "id": "gitnexus_debugging_skill_checklist",
+      "community": 4,
+      "norm_label": "checklist"
+    },
+    {
+      "label": "code:block2 (- [ ] Understand the symptom (error message, unexpected beha)",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-debugging/SKILL.md",
+      "source_location": "L29",
+      "id": "gitnexus_debugging_skill_codeblock_2",
+      "community": 4,
+      "norm_label": "code:block2 (- [ ] understand the symptom (error message, unexpected beha)"
+    },
+    {
+      "label": "Debugging Patterns",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-debugging/SKILL.md",
+      "source_location": "L39",
+      "id": "gitnexus_debugging_skill_debugging_patterns",
+      "community": 4,
+      "norm_label": "debugging patterns"
+    },
+    {
+      "label": "Tools",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-debugging/SKILL.md",
+      "source_location": "L50",
+      "id": "gitnexus_debugging_skill_tools",
+      "community": 4,
+      "norm_label": "tools"
+    },
+    {
+      "label": "code:block3 (query({search_query: \"payment validation error\"}))",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-debugging/SKILL.md",
+      "source_location": "L54",
+      "id": "gitnexus_debugging_skill_codeblock_3",
+      "community": 4,
+      "norm_label": "code:block3 (query({search_query: \"payment validation error\"}))"
+    },
+    {
+      "label": "code:block4 (context({name: \"validatePayment\"}))",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-debugging/SKILL.md",
+      "source_location": "L62",
+      "id": "gitnexus_debugging_skill_codeblock_4",
+      "community": 4,
+      "norm_label": "code:block4 (context({name: \"validatepayment\"}))"
+    },
+    {
+      "label": "code:cypher (MATCH path = (a)-[:CodeRelation {type: 'CALLS'}*1..2]->(b:Fu)",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-debugging/SKILL.md",
+      "source_location": "L71",
+      "id": "gitnexus_debugging_skill_codeblock_5",
+      "community": 4,
+      "norm_label": "code:cypher (match path = (a)-[:coderelation {type: 'calls'}*1..2]->(b:fu)"
+    },
+    {
+      "label": "code:block6 (trace({ from: \"processCheckout\", to: \"fetchRates\" }))",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-debugging/SKILL.md",
+      "source_location": "L78",
+      "id": "gitnexus_debugging_skill_codeblock_6",
+      "community": 4,
+      "norm_label": "code:block6 (trace({ from: \"processcheckout\", to: \"fetchrates\" }))"
+    },
+    {
+      "label": "Example: \"Payment endpoint returns 500 intermittently\"",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-debugging/SKILL.md",
+      "source_location": "L87",
+      "id": "gitnexus_debugging_skill_example_payment_endpoint_returns_500_intermittently",
+      "community": 4,
+      "norm_label": "example: \"payment endpoint returns 500 intermittently\""
+    },
+    {
+      "label": "code:block7 (1. query({search_query: \"payment error handling\"}))",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-debugging/SKILL.md",
+      "source_location": "L89",
+      "id": "gitnexus_debugging_skill_codeblock_7",
+      "community": 4,
+      "norm_label": "code:block7 (1. query({search_query: \"payment error handling\"}))"
+    },
+    {
+      "label": "SKILL.md",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-exploring/SKILL.md",
+      "source_location": "L1",
+      "id": "claude_skills_gitnexus_gitnexus_exploring_skill_md",
+      "community": 7,
+      "norm_label": "skill.md"
+    },
+    {
+      "label": "Exploring Codebases with GitNexus",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-exploring/SKILL.md",
+      "source_location": "L6",
+      "id": "gitnexus_exploring_skill_exploring_codebases_with_gitnexus",
+      "community": 7,
+      "norm_label": "exploring codebases with gitnexus"
+    },
+    {
+      "label": "When to Use",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-exploring/SKILL.md",
+      "source_location": "L8",
+      "id": "gitnexus_exploring_skill_when_to_use",
+      "community": 7,
+      "norm_label": "when to use"
+    },
+    {
+      "label": "Workflow",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-exploring/SKILL.md",
+      "source_location": "L16",
+      "id": "gitnexus_exploring_skill_workflow",
+      "community": 7,
+      "norm_label": "workflow"
+    },
+    {
+      "label": "code:block1 (1. READ gitnexus://repos                          \u2192 Discover)",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-exploring/SKILL.md",
+      "source_location": "L18",
+      "id": "gitnexus_exploring_skill_codeblock_1",
+      "community": 7,
+      "norm_label": "code:block1 (1. read gitnexus://repos                          \u2192 discover)"
+    },
+    {
+      "label": "Checklist",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-exploring/SKILL.md",
+      "source_location": "L28",
+      "id": "gitnexus_exploring_skill_checklist",
+      "community": 7,
+      "norm_label": "checklist"
+    },
+    {
+      "label": "code:block2 (- [ ] READ gitnexus://repo/{name}/context)",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-exploring/SKILL.md",
+      "source_location": "L30",
+      "id": "gitnexus_exploring_skill_codeblock_2",
+      "community": 7,
+      "norm_label": "code:block2 (- [ ] read gitnexus://repo/{name}/context)"
+    },
+    {
+      "label": "Resources",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-exploring/SKILL.md",
+      "source_location": "L39",
+      "id": "gitnexus_exploring_skill_resources",
+      "community": 7,
+      "norm_label": "resources"
+    },
+    {
+      "label": "Tools",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-exploring/SKILL.md",
+      "source_location": "L48",
+      "id": "gitnexus_exploring_skill_tools",
+      "community": 7,
+      "norm_label": "tools"
+    },
+    {
+      "label": "code:block3 (query({search_query: \"payment processing\"}))",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-exploring/SKILL.md",
+      "source_location": "L52",
+      "id": "gitnexus_exploring_skill_codeblock_3",
+      "community": 7,
+      "norm_label": "code:block3 (query({search_query: \"payment processing\"}))"
+    },
+    {
+      "label": "code:block4 (context({name: \"validateUser\"}))",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-exploring/SKILL.md",
+      "source_location": "L60",
+      "id": "gitnexus_exploring_skill_codeblock_4",
+      "community": 7,
+      "norm_label": "code:block4 (context({name: \"validateuser\"}))"
+    },
+    {
+      "label": "Example: \"How does payment processing work?\"",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-exploring/SKILL.md",
+      "source_location": "L67",
+      "id": "gitnexus_exploring_skill_example_how_does_payment_processing_work",
+      "community": 7,
+      "norm_label": "example: \"how does payment processing work?\""
+    },
+    {
+      "label": "code:block5 (1. READ gitnexus://repo/my-app/context       \u2192 918 symbols, )",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-exploring/SKILL.md",
+      "source_location": "L69",
+      "id": "gitnexus_exploring_skill_codeblock_5",
+      "community": 7,
+      "norm_label": "code:block5 (1. read gitnexus://repo/my-app/context       \u2192 918 symbols, )"
+    },
+    {
+      "label": "SKILL.md",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-guide/SKILL.md",
+      "source_location": "L1",
+      "id": "claude_skills_gitnexus_gitnexus_guide_skill_md",
+      "community": 5,
+      "norm_label": "skill.md"
+    },
+    {
+      "label": "GitNexus Guide",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-guide/SKILL.md",
+      "source_location": "L6",
+      "id": "gitnexus_guide_skill_gitnexus_guide",
+      "community": 5,
+      "norm_label": "gitnexus guide"
+    },
+    {
+      "label": "Always Start Here",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-guide/SKILL.md",
+      "source_location": "L10",
+      "id": "gitnexus_guide_skill_always_start_here",
+      "community": 5,
+      "norm_label": "always start here"
+    },
+    {
+      "label": "Skills",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-guide/SKILL.md",
+      "source_location": "L20",
+      "id": "gitnexus_guide_skill_skills",
+      "community": 5,
+      "norm_label": "skills"
+    },
+    {
+      "label": "Tools Reference",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-guide/SKILL.md",
+      "source_location": "L31",
+      "id": "gitnexus_guide_skill_tools_reference",
+      "community": 5,
+      "norm_label": "tools reference"
+    },
+    {
+      "label": "Paginating `list_repos`",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-guide/SKILL.md",
+      "source_location": "L53",
+      "id": "gitnexus_guide_skill_paginating_list_repos",
+      "community": 5,
+      "norm_label": "paginating `list_repos`"
+    },
+    {
+      "label": "code:jsonc ({)",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-guide/SKILL.md",
+      "source_location": "L57",
+      "id": "gitnexus_guide_skill_codeblock_1",
+      "community": 5,
+      "norm_label": "code:jsonc ({)"
+    },
+    {
+      "label": "code:text (list_repos {}               \u2192 repos 1\u201350,    nextOffset 50, )",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-guide/SKILL.md",
+      "source_location": "L75",
+      "id": "gitnexus_guide_skill_codeblock_2",
+      "community": 5,
+      "norm_label": "code:text (list_repos {}               \u2192 repos 1\u201350,    nextoffset 50, )"
+    },
+    {
+      "label": "Taint findings (`explain`)",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-guide/SKILL.md",
+      "source_location": "L84",
+      "id": "gitnexus_guide_skill_taint_findings_explain",
+      "community": 5,
+      "norm_label": "taint findings (`explain`)"
+    },
+    {
+      "label": "Control & data dependence (`pdg_query`)",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-guide/SKILL.md",
+      "source_location": "L94",
+      "id": "gitnexus_guide_skill_control_data_dependence_pdg_query",
+      "community": 5,
+      "norm_label": "control & data dependence (`pdg_query`)"
+    },
+    {
+      "label": "Shortest path between two symbols (`trace`)",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-guide/SKILL.md",
+      "source_location": "L103",
+      "id": "gitnexus_guide_skill_shortest_path_between_two_symbols_trace",
+      "community": 5,
+      "norm_label": "shortest path between two symbols (`trace`)"
+    },
+    {
+      "label": "Resources Reference",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-guide/SKILL.md",
+      "source_location": "L115",
+      "id": "gitnexus_guide_skill_resources_reference",
+      "community": 5,
+      "norm_label": "resources reference"
+    },
+    {
+      "label": "Graph Schema",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-guide/SKILL.md",
+      "source_location": "L128",
+      "id": "gitnexus_guide_skill_graph_schema",
+      "community": 5,
+      "norm_label": "graph schema"
+    },
+    {
+      "label": "code:cypher (MATCH (caller)-[:CodeRelation {type: 'CALLS'}]->(f:Function )",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-guide/SKILL.md",
+      "source_location": "L135",
+      "id": "gitnexus_guide_skill_codeblock_3",
+      "community": 5,
+      "norm_label": "code:cypher (match (caller)-[:coderelation {type: 'calls'}]->(f:function )"
+    },
+    {
+      "label": "SKILL.md",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-impact-analysis/SKILL.md",
+      "source_location": "L1",
+      "id": "claude_skills_gitnexus_gitnexus_impact_analysis_skill_md",
+      "community": 6,
+      "norm_label": "skill.md"
+    },
+    {
+      "label": "Impact Analysis with GitNexus",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-impact-analysis/SKILL.md",
+      "source_location": "L6",
+      "id": "gitnexus_impact_analysis_skill_impact_analysis_with_gitnexus",
+      "community": 6,
+      "norm_label": "impact analysis with gitnexus"
+    },
+    {
+      "label": "When to Use",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-impact-analysis/SKILL.md",
+      "source_location": "L8",
+      "id": "gitnexus_impact_analysis_skill_when_to_use",
+      "community": 6,
+      "norm_label": "when to use"
+    },
+    {
+      "label": "Workflow",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-impact-analysis/SKILL.md",
+      "source_location": "L17",
+      "id": "gitnexus_impact_analysis_skill_workflow",
+      "community": 6,
+      "norm_label": "workflow"
+    },
+    {
+      "label": "code:block1 (1. impact({target: \"X\", direction: \"upstream\"})  \u2192 What depe)",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-impact-analysis/SKILL.md",
+      "source_location": "L19",
+      "id": "gitnexus_impact_analysis_skill_codeblock_1",
+      "community": 6,
+      "norm_label": "code:block1 (1. impact({target: \"x\", direction: \"upstream\"})  \u2192 what depe)"
+    },
+    {
+      "label": "Checklist",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-impact-analysis/SKILL.md",
+      "source_location": "L28",
+      "id": "gitnexus_impact_analysis_skill_checklist",
+      "community": 6,
+      "norm_label": "checklist"
+    },
+    {
+      "label": "code:block2 (- [ ] impact({target, direction: \"upstream\"}) to find depend)",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-impact-analysis/SKILL.md",
+      "source_location": "L30",
+      "id": "gitnexus_impact_analysis_skill_codeblock_2",
+      "community": 6,
+      "norm_label": "code:block2 (- [ ] impact({target, direction: \"upstream\"}) to find depend)"
+    },
+    {
+      "label": "Understanding Output",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-impact-analysis/SKILL.md",
+      "source_location": "L39",
+      "id": "gitnexus_impact_analysis_skill_understanding_output",
+      "community": 6,
+      "norm_label": "understanding output"
+    },
+    {
+      "label": "Risk Assessment",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-impact-analysis/SKILL.md",
+      "source_location": "L47",
+      "id": "gitnexus_impact_analysis_skill_risk_assessment",
+      "community": 6,
+      "norm_label": "risk assessment"
+    },
+    {
+      "label": "Tools",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-impact-analysis/SKILL.md",
+      "source_location": "L56",
+      "id": "gitnexus_impact_analysis_skill_tools",
+      "community": 6,
+      "norm_label": "tools"
+    },
+    {
+      "label": "code:block3 (impact({)",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-impact-analysis/SKILL.md",
+      "source_location": "L60",
+      "id": "gitnexus_impact_analysis_skill_codeblock_3",
+      "community": 6,
+      "norm_label": "code:block3 (impact({)"
+    },
+    {
+      "label": "code:block4 (detect_changes({scope: \"staged\"}))",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-impact-analysis/SKILL.md",
+      "source_location": "L78",
+      "id": "gitnexus_impact_analysis_skill_codeblock_4",
+      "community": 6,
+      "norm_label": "code:block4 (detect_changes({scope: \"staged\"}))"
+    },
+    {
+      "label": "Example: \"What breaks if I change validateUser?\"",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-impact-analysis/SKILL.md",
+      "source_location": "L86",
+      "id": "gitnexus_impact_analysis_skill_example_what_breaks_if_i_change_validateuser",
+      "community": 6,
+      "norm_label": "example: \"what breaks if i change validateuser?\""
+    },
+    {
+      "label": "code:block5 (1. impact({target: \"validateUser\", direction: \"upstream\"}))",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-impact-analysis/SKILL.md",
+      "source_location": "L88",
+      "id": "gitnexus_impact_analysis_skill_codeblock_5",
+      "community": 6,
+      "norm_label": "code:block5 (1. impact({target: \"validateuser\", direction: \"upstream\"}))"
+    },
+    {
+      "label": "SKILL.md",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L1",
+      "id": "claude_skills_gitnexus_gitnexus_refactoring_skill_md",
+      "community": 0,
+      "norm_label": "skill.md"
+    },
+    {
+      "label": "Refactoring with GitNexus",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L6",
+      "id": "gitnexus_refactoring_skill_refactoring_with_gitnexus",
+      "community": 0,
+      "norm_label": "refactoring with gitnexus"
+    },
+    {
+      "label": "When to Use",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L8",
+      "id": "gitnexus_refactoring_skill_when_to_use",
+      "community": 0,
+      "norm_label": "when to use"
+    },
+    {
+      "label": "Workflow",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L16",
+      "id": "gitnexus_refactoring_skill_workflow",
+      "community": 0,
+      "norm_label": "workflow"
+    },
+    {
+      "label": "code:block1 (1. impact({target: \"X\", direction: \"upstream\"})  \u2192 Map all d)",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L18",
+      "id": "gitnexus_refactoring_skill_codeblock_1",
+      "community": 0,
+      "norm_label": "code:block1 (1. impact({target: \"x\", direction: \"upstream\"})  \u2192 map all d)"
+    },
+    {
+      "label": "Checklists",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L27",
+      "id": "gitnexus_refactoring_skill_checklists",
+      "community": 0,
+      "norm_label": "checklists"
+    },
+    {
+      "label": "Rename Symbol",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L29",
+      "id": "gitnexus_refactoring_skill_rename_symbol",
+      "community": 0,
+      "norm_label": "rename symbol"
+    },
+    {
+      "label": "code:block2 (- [ ] rename({symbol_name: \"oldName\", new_name: \"newName\", d)",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L31",
+      "id": "gitnexus_refactoring_skill_codeblock_2",
+      "community": 0,
+      "norm_label": "code:block2 (- [ ] rename({symbol_name: \"oldname\", new_name: \"newname\", d)"
+    },
+    {
+      "label": "Extract Module",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L39",
+      "id": "gitnexus_refactoring_skill_extract_module",
+      "community": 0,
+      "norm_label": "extract module"
+    },
+    {
+      "label": "code:block3 (- [ ] context({name: target}) \u2014 see all incoming/outgoing re)",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L41",
+      "id": "gitnexus_refactoring_skill_codeblock_3",
+      "community": 0,
+      "norm_label": "code:block3 (- [ ] context({name: target}) \u2014 see all incoming/outgoing re)"
+    },
+    {
+      "label": "Split Function/Service",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L50",
+      "id": "gitnexus_refactoring_skill_split_function_service",
+      "community": 0,
+      "norm_label": "split function/service"
+    },
+    {
+      "label": "code:block4 (- [ ] context({name: target}) \u2014 understand all callees)",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L52",
+      "id": "gitnexus_refactoring_skill_codeblock_4",
+      "community": 0,
+      "norm_label": "code:block4 (- [ ] context({name: target}) \u2014 understand all callees)"
+    },
+    {
+      "label": "Tools",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L62",
+      "id": "gitnexus_refactoring_skill_tools",
+      "community": 0,
+      "norm_label": "tools"
+    },
+    {
+      "label": "code:block5 (rename({symbol_name: \"validateUser\", new_name: \"authenticate)",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L66",
+      "id": "gitnexus_refactoring_skill_codeblock_5",
+      "community": 0,
+      "norm_label": "code:block5 (rename({symbol_name: \"validateuser\", new_name: \"authenticate)"
+    },
+    {
+      "label": "code:block6 (impact({target: \"validateUser\", direction: \"upstream\"}))",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L75",
+      "id": "gitnexus_refactoring_skill_codeblock_6",
+      "community": 0,
+      "norm_label": "code:block6 (impact({target: \"validateuser\", direction: \"upstream\"}))"
+    },
+    {
+      "label": "code:block7 (detect_changes({scope: \"all\"}))",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L83",
+      "id": "gitnexus_refactoring_skill_codeblock_7",
+      "community": 0,
+      "norm_label": "code:block7 (detect_changes({scope: \"all\"}))"
+    },
+    {
+      "label": "code:cypher (MATCH (caller)-[:CodeRelation {type: 'CALLS'}]->(f:Function )",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L92",
+      "id": "gitnexus_refactoring_skill_codeblock_8",
+      "community": 0,
+      "norm_label": "code:cypher (match (caller)-[:coderelation {type: 'calls'}]->(f:function )"
+    },
+    {
+      "label": "Risk Rules",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L97",
+      "id": "gitnexus_refactoring_skill_risk_rules",
+      "community": 0,
+      "norm_label": "risk rules"
+    },
+    {
+      "label": "Example: Rename `validateUser` to `authenticateUser`",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L106",
+      "id": "gitnexus_refactoring_skill_example_rename_validateuser_to_authenticateuser",
+      "community": 0,
+      "norm_label": "example: rename `validateuser` to `authenticateuser`"
+    },
+    {
+      "label": "code:block9 (1. rename({symbol_name: \"validateUser\", new_name: \"authentic)",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L108",
+      "id": "gitnexus_refactoring_skill_codeblock_9",
+      "community": 0,
+      "norm_label": "code:block9 (1. rename({symbol_name: \"validateuser\", new_name: \"authentic)"
+    }
+  ],
+  "links": [
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "opencode.json",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "opencode_json",
+      "target": "tool_agent_opencode_schema",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "opencode.json",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "opencode_json",
+      "target": "tool_agent_opencode_agent",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "opencode.json",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "tool_agent_opencode_agent",
+      "target": "tool_agent_opencode_agent_orchestrator",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "opencode.json",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "tool_agent_opencode_agent_orchestrator",
+      "target": "tool_agent_opencode_orchestrator_description",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "opencode.json",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "tool_agent_opencode_agent_orchestrator",
+      "target": "tool_agent_opencode_orchestrator_mode",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "opencode.json",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "tool_agent_opencode_agent_orchestrator",
+      "target": "tool_agent_opencode_orchestrator_model",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "opencode.json",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "tool_agent_opencode_agent_orchestrator",
+      "target": "tool_agent_opencode_orchestrator_permission",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "opencode.json",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "tool_agent_opencode_agent_orchestrator",
+      "target": "tool_agent_opencode_orchestrator_prompt",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "opencode.json",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "tool_agent_opencode_orchestrator_permission",
+      "target": "tool_agent_opencode_permission_read",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "opencode.json",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "tool_agent_opencode_orchestrator_permission",
+      "target": "tool_agent_opencode_permission_edit",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "opencode.json",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "tool_agent_opencode_orchestrator_permission",
+      "target": "tool_agent_opencode_permission_bash",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "opencode.json",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "tool_agent_opencode_orchestrator_permission",
+      "target": "tool_agent_opencode_permission_grep",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".gitnexus/gitnexus.json",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "gitnexus_gitnexus_json",
+      "target": "gitnexus_gitnexus_repopath",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".gitnexus/gitnexus.json",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "gitnexus_gitnexus_json",
+      "target": "gitnexus_gitnexus_lastcommit",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".gitnexus/gitnexus.json",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "gitnexus_gitnexus_json",
+      "target": "gitnexus_gitnexus_indexedat",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".gitnexus/gitnexus.json",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "gitnexus_gitnexus_json",
+      "target": "gitnexus_gitnexus_remoteurl",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".gitnexus/gitnexus.json",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "gitnexus_gitnexus_json",
+      "target": "gitnexus_gitnexus_stats",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".gitnexus/gitnexus.json",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "gitnexus_gitnexus_json",
+      "target": "gitnexus_gitnexus_capabilities",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".gitnexus/gitnexus.json",
+      "source_location": "L30",
+      "weight": 1.0,
+      "source": "gitnexus_gitnexus_json",
+      "target": "gitnexus_gitnexus_schemaversion",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".gitnexus/gitnexus.json",
+      "source_location": "L31",
+      "weight": 1.0,
+      "source": "gitnexus_gitnexus_json",
+      "target": "gitnexus_gitnexus_cjksegmentation",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".gitnexus/gitnexus.json",
+      "source_location": "L32",
+      "weight": 1.0,
+      "source": "gitnexus_gitnexus_json",
+      "target": "gitnexus_gitnexus_filehashes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".gitnexus/gitnexus.json",
+      "source_location": "L35",
+      "weight": 1.0,
+      "source": "gitnexus_gitnexus_json",
+      "target": "gitnexus_gitnexus_cachekeys",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".gitnexus/gitnexus.json",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "gitnexus_gitnexus_stats",
+      "target": "gitnexus_gitnexus_stats_files",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".gitnexus/gitnexus.json",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "gitnexus_gitnexus_stats",
+      "target": "gitnexus_gitnexus_stats_nodes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".gitnexus/gitnexus.json",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "gitnexus_gitnexus_stats",
+      "target": "gitnexus_gitnexus_stats_edges",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".gitnexus/gitnexus.json",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "gitnexus_gitnexus_stats",
+      "target": "gitnexus_gitnexus_stats_communities",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".gitnexus/gitnexus.json",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "gitnexus_gitnexus_stats",
+      "target": "gitnexus_gitnexus_stats_processes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".gitnexus/gitnexus.json",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "gitnexus_gitnexus_stats",
+      "target": "gitnexus_gitnexus_stats_embeddings",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".gitnexus/gitnexus.json",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "gitnexus_gitnexus_capabilities",
+      "target": "gitnexus_gitnexus_capabilities_graph",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".gitnexus/gitnexus.json",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "gitnexus_gitnexus_capabilities",
+      "target": "gitnexus_gitnexus_capabilities_fts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".gitnexus/gitnexus.json",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "gitnexus_gitnexus_capabilities",
+      "target": "gitnexus_gitnexus_capabilities_vectorsearch",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".gitnexus/gitnexus.json",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "gitnexus_gitnexus_capabilities_graph",
+      "target": "gitnexus_gitnexus_graph_provider",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".gitnexus/gitnexus.json",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "gitnexus_gitnexus_capabilities_graph",
+      "target": "gitnexus_gitnexus_graph_status",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".gitnexus/gitnexus.json",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "gitnexus_gitnexus_capabilities_fts",
+      "target": "gitnexus_gitnexus_fts_provider",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".gitnexus/gitnexus.json",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "gitnexus_gitnexus_capabilities_fts",
+      "target": "gitnexus_gitnexus_fts_status",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".gitnexus/gitnexus.json",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "gitnexus_gitnexus_capabilities_vectorsearch",
+      "target": "gitnexus_gitnexus_vectorsearch_provider",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".gitnexus/gitnexus.json",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "gitnexus_gitnexus_capabilities_vectorsearch",
+      "target": "gitnexus_gitnexus_vectorsearch_status",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".gitnexus/gitnexus.json",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "gitnexus_gitnexus_capabilities_vectorsearch",
+      "target": "gitnexus_gitnexus_vectorsearch_exactscanlimit",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".gitnexus/gitnexus.json",
+      "source_location": "L27",
+      "weight": 1.0,
+      "source": "gitnexus_gitnexus_capabilities_vectorsearch",
+      "target": "gitnexus_gitnexus_vectorsearch_reason",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".gitnexus/gitnexus.json",
+      "source_location": "L33",
+      "weight": 1.0,
+      "source": "gitnexus_gitnexus_filehashes",
+      "target": "gitnexus_gitnexus_filehashes_opencode_json",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".gitnexus/meta.json",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "gitnexus_meta_json",
+      "target": "gitnexus_meta_repopath",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".gitnexus/meta.json",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "gitnexus_meta_json",
+      "target": "gitnexus_meta_lastcommit",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".gitnexus/meta.json",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "gitnexus_meta_json",
+      "target": "gitnexus_meta_indexedat",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".gitnexus/meta.json",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "gitnexus_meta_json",
+      "target": "gitnexus_meta_remoteurl",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".gitnexus/meta.json",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "gitnexus_meta_json",
+      "target": "gitnexus_meta_stats",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".gitnexus/meta.json",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "gitnexus_meta_json",
+      "target": "gitnexus_meta_capabilities",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".gitnexus/meta.json",
+      "source_location": "L30",
+      "weight": 1.0,
+      "source": "gitnexus_meta_json",
+      "target": "gitnexus_meta_schemaversion",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".gitnexus/meta.json",
+      "source_location": "L31",
+      "weight": 1.0,
+      "source": "gitnexus_meta_json",
+      "target": "gitnexus_meta_cjksegmentation",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".gitnexus/meta.json",
+      "source_location": "L32",
+      "weight": 1.0,
+      "source": "gitnexus_meta_json",
+      "target": "gitnexus_meta_filehashes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".gitnexus/meta.json",
+      "source_location": "L35",
+      "weight": 1.0,
+      "source": "gitnexus_meta_json",
+      "target": "gitnexus_meta_cachekeys",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".gitnexus/meta.json",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "gitnexus_meta_stats",
+      "target": "gitnexus_meta_stats_files",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".gitnexus/meta.json",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "gitnexus_meta_stats",
+      "target": "gitnexus_meta_stats_nodes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".gitnexus/meta.json",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "gitnexus_meta_stats",
+      "target": "gitnexus_meta_stats_edges",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".gitnexus/meta.json",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "gitnexus_meta_stats",
+      "target": "gitnexus_meta_stats_communities",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".gitnexus/meta.json",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "gitnexus_meta_stats",
+      "target": "gitnexus_meta_stats_processes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".gitnexus/meta.json",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "gitnexus_meta_stats",
+      "target": "gitnexus_meta_stats_embeddings",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".gitnexus/meta.json",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "gitnexus_meta_capabilities",
+      "target": "gitnexus_meta_capabilities_graph",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".gitnexus/meta.json",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "gitnexus_meta_capabilities",
+      "target": "gitnexus_meta_capabilities_fts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".gitnexus/meta.json",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "gitnexus_meta_capabilities",
+      "target": "gitnexus_meta_capabilities_vectorsearch",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".gitnexus/meta.json",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "gitnexus_meta_capabilities_graph",
+      "target": "gitnexus_meta_graph_provider",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".gitnexus/meta.json",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "gitnexus_meta_capabilities_graph",
+      "target": "gitnexus_meta_graph_status",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".gitnexus/meta.json",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "gitnexus_meta_capabilities_fts",
+      "target": "gitnexus_meta_fts_provider",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".gitnexus/meta.json",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "gitnexus_meta_capabilities_fts",
+      "target": "gitnexus_meta_fts_status",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".gitnexus/meta.json",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "gitnexus_meta_capabilities_vectorsearch",
+      "target": "gitnexus_meta_vectorsearch_provider",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".gitnexus/meta.json",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "gitnexus_meta_capabilities_vectorsearch",
+      "target": "gitnexus_meta_vectorsearch_status",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".gitnexus/meta.json",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "gitnexus_meta_capabilities_vectorsearch",
+      "target": "gitnexus_meta_vectorsearch_exactscanlimit",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".gitnexus/meta.json",
+      "source_location": "L27",
+      "weight": 1.0,
+      "source": "gitnexus_meta_capabilities_vectorsearch",
+      "target": "gitnexus_meta_vectorsearch_reason",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".gitnexus/meta.json",
+      "source_location": "L33",
+      "weight": 1.0,
+      "source": "gitnexus_meta_filehashes",
+      "target": "gitnexus_meta_filehashes_opencode_json",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".gitnexus/parse-cache/index.json",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "gitnexus_parse_cache_index_json",
+      "target": "parse_cache_index_version",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".gitnexus/parse-cache/index.json",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "gitnexus_parse_cache_index_json",
+      "target": "parse_cache_index_keys",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".opencode/opencode.json",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "opencode_opencode_json",
+      "target": "opencode_opencode_schema",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".opencode/opencode.json",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "opencode_opencode_json",
+      "target": "opencode_opencode_plugin",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".opencode/plugins/graphify.js",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "opencode_plugins_graphify_js",
+      "target": "plugins_graphify_graphifyplugin",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "AGENTS.md",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "agents_md",
+      "target": "tool_agent_agents_gitnexus_code_intelligence",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "AGENTS.md",
+      "source_location": "L47",
+      "weight": 1.0,
+      "source": "agents_md",
+      "target": "tool_agent_agents_graphify_knowledge_graph",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "AGENTS.md",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "tool_agent_agents_gitnexus_code_intelligence",
+      "target": "tool_agent_agents_always_do",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "AGENTS.md",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "tool_agent_agents_gitnexus_code_intelligence",
+      "target": "tool_agent_agents_never_do",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "AGENTS.md",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "tool_agent_agents_gitnexus_code_intelligence",
+      "target": "tool_agent_agents_resources",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "AGENTS.md",
+      "source_location": "L33",
+      "weight": 1.0,
+      "source": "tool_agent_agents_gitnexus_code_intelligence",
+      "target": "tool_agent_agents_cli",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "AGENTS.md",
+      "source_location": "L51",
+      "weight": 1.0,
+      "source": "tool_agent_agents_graphify_knowledge_graph",
+      "target": "tool_agent_agents_always_do_51",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "AGENTS.md",
+      "source_location": "L58",
+      "weight": 1.0,
+      "source": "tool_agent_agents_graphify_knowledge_graph",
+      "target": "tool_agent_agents_never_do_58",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CLAUDE.md",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "claude_md",
+      "target": "tool_agent_claude_gitnexus_code_intelligence",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CLAUDE.md",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "tool_agent_claude_gitnexus_code_intelligence",
+      "target": "tool_agent_claude_always_do",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CLAUDE.md",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "tool_agent_claude_gitnexus_code_intelligence",
+      "target": "tool_agent_claude_never_do",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CLAUDE.md",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "tool_agent_claude_gitnexus_code_intelligence",
+      "target": "tool_agent_claude_resources",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CLAUDE.md",
+      "source_location": "L33",
+      "weight": 1.0,
+      "source": "tool_agent_claude_gitnexus_code_intelligence",
+      "target": "tool_agent_claude_cli",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-cli/SKILL.md",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "claude_skills_gitnexus_gitnexus_cli_skill_md",
+      "target": "gitnexus_cli_skill_gitnexus_cli_commands",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-cli/SKILL.md",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "gitnexus_cli_skill_gitnexus_cli_commands",
+      "target": "gitnexus_cli_skill_commands",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-cli/SKILL.md",
+      "source_location": "L77",
+      "weight": 1.0,
+      "source": "gitnexus_cli_skill_gitnexus_cli_commands",
+      "target": "gitnexus_cli_skill_after_indexing",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-cli/SKILL.md",
+      "source_location": "L82",
+      "weight": 1.0,
+      "source": "gitnexus_cli_skill_gitnexus_cli_commands",
+      "target": "gitnexus_cli_skill_troubleshooting",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-cli/SKILL.md",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "gitnexus_cli_skill_commands",
+      "target": "gitnexus_cli_skill_analyze_build_or_refresh_the_index",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-cli/SKILL.md",
+      "source_location": "L31",
+      "weight": 1.0,
+      "source": "gitnexus_cli_skill_commands",
+      "target": "gitnexus_cli_skill_status_check_index_freshness",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-cli/SKILL.md",
+      "source_location": "L39",
+      "weight": 1.0,
+      "source": "gitnexus_cli_skill_commands",
+      "target": "gitnexus_cli_skill_clean_delete_the_index",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-cli/SKILL.md",
+      "source_location": "L52",
+      "weight": 1.0,
+      "source": "gitnexus_cli_skill_commands",
+      "target": "gitnexus_cli_skill_wiki_generate_documentation_from_the_graph",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-cli/SKILL.md",
+      "source_location": "L69",
+      "weight": 1.0,
+      "source": "gitnexus_cli_skill_commands",
+      "target": "gitnexus_cli_skill_list_show_all_indexed_repos",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-cli/SKILL.md",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "gitnexus_cli_skill_analyze_build_or_refresh_the_index",
+      "target": "gitnexus_cli_skill_codeblock_1",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-cli/SKILL.md",
+      "source_location": "L33",
+      "weight": 1.0,
+      "source": "gitnexus_cli_skill_status_check_index_freshness",
+      "target": "gitnexus_cli_skill_codeblock_2",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-cli/SKILL.md",
+      "source_location": "L41",
+      "weight": 1.0,
+      "source": "gitnexus_cli_skill_clean_delete_the_index",
+      "target": "gitnexus_cli_skill_codeblock_3",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-cli/SKILL.md",
+      "source_location": "L54",
+      "weight": 1.0,
+      "source": "gitnexus_cli_skill_wiki_generate_documentation_from_the_graph",
+      "target": "gitnexus_cli_skill_codeblock_4",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-cli/SKILL.md",
+      "source_location": "L71",
+      "weight": 1.0,
+      "source": "gitnexus_cli_skill_list_show_all_indexed_repos",
+      "target": "gitnexus_cli_skill_codeblock_5",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-debugging/SKILL.md",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "claude_skills_gitnexus_gitnexus_debugging_skill_md",
+      "target": "gitnexus_debugging_skill_debugging_with_gitnexus",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-debugging/SKILL.md",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "gitnexus_debugging_skill_debugging_with_gitnexus",
+      "target": "gitnexus_debugging_skill_when_to_use",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-debugging/SKILL.md",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "gitnexus_debugging_skill_debugging_with_gitnexus",
+      "target": "gitnexus_debugging_skill_workflow",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-debugging/SKILL.md",
+      "source_location": "L27",
+      "weight": 1.0,
+      "source": "gitnexus_debugging_skill_debugging_with_gitnexus",
+      "target": "gitnexus_debugging_skill_checklist",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-debugging/SKILL.md",
+      "source_location": "L39",
+      "weight": 1.0,
+      "source": "gitnexus_debugging_skill_debugging_with_gitnexus",
+      "target": "gitnexus_debugging_skill_debugging_patterns",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-debugging/SKILL.md",
+      "source_location": "L50",
+      "weight": 1.0,
+      "source": "gitnexus_debugging_skill_debugging_with_gitnexus",
+      "target": "gitnexus_debugging_skill_tools",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-debugging/SKILL.md",
+      "source_location": "L87",
+      "weight": 1.0,
+      "source": "gitnexus_debugging_skill_debugging_with_gitnexus",
+      "target": "gitnexus_debugging_skill_example_payment_endpoint_returns_500_intermittently",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-debugging/SKILL.md",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "gitnexus_debugging_skill_workflow",
+      "target": "gitnexus_debugging_skill_codeblock_1",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-debugging/SKILL.md",
+      "source_location": "L29",
+      "weight": 1.0,
+      "source": "gitnexus_debugging_skill_checklist",
+      "target": "gitnexus_debugging_skill_codeblock_2",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-debugging/SKILL.md",
+      "source_location": "L54",
+      "weight": 1.0,
+      "source": "gitnexus_debugging_skill_tools",
+      "target": "gitnexus_debugging_skill_codeblock_3",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-debugging/SKILL.md",
+      "source_location": "L62",
+      "weight": 1.0,
+      "source": "gitnexus_debugging_skill_tools",
+      "target": "gitnexus_debugging_skill_codeblock_4",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-debugging/SKILL.md",
+      "source_location": "L71",
+      "weight": 1.0,
+      "source": "gitnexus_debugging_skill_tools",
+      "target": "gitnexus_debugging_skill_codeblock_5",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-debugging/SKILL.md",
+      "source_location": "L78",
+      "weight": 1.0,
+      "source": "gitnexus_debugging_skill_tools",
+      "target": "gitnexus_debugging_skill_codeblock_6",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-debugging/SKILL.md",
+      "source_location": "L89",
+      "weight": 1.0,
+      "source": "gitnexus_debugging_skill_example_payment_endpoint_returns_500_intermittently",
+      "target": "gitnexus_debugging_skill_codeblock_7",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-exploring/SKILL.md",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "claude_skills_gitnexus_gitnexus_exploring_skill_md",
+      "target": "gitnexus_exploring_skill_exploring_codebases_with_gitnexus",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-exploring/SKILL.md",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "gitnexus_exploring_skill_exploring_codebases_with_gitnexus",
+      "target": "gitnexus_exploring_skill_when_to_use",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-exploring/SKILL.md",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "gitnexus_exploring_skill_exploring_codebases_with_gitnexus",
+      "target": "gitnexus_exploring_skill_workflow",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-exploring/SKILL.md",
+      "source_location": "L28",
+      "weight": 1.0,
+      "source": "gitnexus_exploring_skill_exploring_codebases_with_gitnexus",
+      "target": "gitnexus_exploring_skill_checklist",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-exploring/SKILL.md",
+      "source_location": "L39",
+      "weight": 1.0,
+      "source": "gitnexus_exploring_skill_exploring_codebases_with_gitnexus",
+      "target": "gitnexus_exploring_skill_resources",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-exploring/SKILL.md",
+      "source_location": "L48",
+      "weight": 1.0,
+      "source": "gitnexus_exploring_skill_exploring_codebases_with_gitnexus",
+      "target": "gitnexus_exploring_skill_tools",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-exploring/SKILL.md",
+      "source_location": "L67",
+      "weight": 1.0,
+      "source": "gitnexus_exploring_skill_exploring_codebases_with_gitnexus",
+      "target": "gitnexus_exploring_skill_example_how_does_payment_processing_work",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-exploring/SKILL.md",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "gitnexus_exploring_skill_workflow",
+      "target": "gitnexus_exploring_skill_codeblock_1",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-exploring/SKILL.md",
+      "source_location": "L30",
+      "weight": 1.0,
+      "source": "gitnexus_exploring_skill_checklist",
+      "target": "gitnexus_exploring_skill_codeblock_2",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-exploring/SKILL.md",
+      "source_location": "L52",
+      "weight": 1.0,
+      "source": "gitnexus_exploring_skill_tools",
+      "target": "gitnexus_exploring_skill_codeblock_3",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-exploring/SKILL.md",
+      "source_location": "L60",
+      "weight": 1.0,
+      "source": "gitnexus_exploring_skill_tools",
+      "target": "gitnexus_exploring_skill_codeblock_4",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-exploring/SKILL.md",
+      "source_location": "L69",
+      "weight": 1.0,
+      "source": "gitnexus_exploring_skill_example_how_does_payment_processing_work",
+      "target": "gitnexus_exploring_skill_codeblock_5",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-guide/SKILL.md",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "claude_skills_gitnexus_gitnexus_guide_skill_md",
+      "target": "gitnexus_guide_skill_gitnexus_guide",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-guide/SKILL.md",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "gitnexus_guide_skill_gitnexus_guide",
+      "target": "gitnexus_guide_skill_always_start_here",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-guide/SKILL.md",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "gitnexus_guide_skill_gitnexus_guide",
+      "target": "gitnexus_guide_skill_skills",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-guide/SKILL.md",
+      "source_location": "L31",
+      "weight": 1.0,
+      "source": "gitnexus_guide_skill_gitnexus_guide",
+      "target": "gitnexus_guide_skill_tools_reference",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-guide/SKILL.md",
+      "source_location": "L115",
+      "weight": 1.0,
+      "source": "gitnexus_guide_skill_gitnexus_guide",
+      "target": "gitnexus_guide_skill_resources_reference",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-guide/SKILL.md",
+      "source_location": "L128",
+      "weight": 1.0,
+      "source": "gitnexus_guide_skill_gitnexus_guide",
+      "target": "gitnexus_guide_skill_graph_schema",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-guide/SKILL.md",
+      "source_location": "L53",
+      "weight": 1.0,
+      "source": "gitnexus_guide_skill_tools_reference",
+      "target": "gitnexus_guide_skill_paginating_list_repos",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-guide/SKILL.md",
+      "source_location": "L84",
+      "weight": 1.0,
+      "source": "gitnexus_guide_skill_tools_reference",
+      "target": "gitnexus_guide_skill_taint_findings_explain",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-guide/SKILL.md",
+      "source_location": "L94",
+      "weight": 1.0,
+      "source": "gitnexus_guide_skill_tools_reference",
+      "target": "gitnexus_guide_skill_control_data_dependence_pdg_query",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-guide/SKILL.md",
+      "source_location": "L103",
+      "weight": 1.0,
+      "source": "gitnexus_guide_skill_tools_reference",
+      "target": "gitnexus_guide_skill_shortest_path_between_two_symbols_trace",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-guide/SKILL.md",
+      "source_location": "L57",
+      "weight": 1.0,
+      "source": "gitnexus_guide_skill_paginating_list_repos",
+      "target": "gitnexus_guide_skill_codeblock_1",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-guide/SKILL.md",
+      "source_location": "L75",
+      "weight": 1.0,
+      "source": "gitnexus_guide_skill_paginating_list_repos",
+      "target": "gitnexus_guide_skill_codeblock_2",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-guide/SKILL.md",
+      "source_location": "L135",
+      "weight": 1.0,
+      "source": "gitnexus_guide_skill_graph_schema",
+      "target": "gitnexus_guide_skill_codeblock_3",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-impact-analysis/SKILL.md",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "claude_skills_gitnexus_gitnexus_impact_analysis_skill_md",
+      "target": "gitnexus_impact_analysis_skill_impact_analysis_with_gitnexus",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-impact-analysis/SKILL.md",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "gitnexus_impact_analysis_skill_impact_analysis_with_gitnexus",
+      "target": "gitnexus_impact_analysis_skill_when_to_use",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-impact-analysis/SKILL.md",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "gitnexus_impact_analysis_skill_impact_analysis_with_gitnexus",
+      "target": "gitnexus_impact_analysis_skill_workflow",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-impact-analysis/SKILL.md",
+      "source_location": "L28",
+      "weight": 1.0,
+      "source": "gitnexus_impact_analysis_skill_impact_analysis_with_gitnexus",
+      "target": "gitnexus_impact_analysis_skill_checklist",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-impact-analysis/SKILL.md",
+      "source_location": "L39",
+      "weight": 1.0,
+      "source": "gitnexus_impact_analysis_skill_impact_analysis_with_gitnexus",
+      "target": "gitnexus_impact_analysis_skill_understanding_output",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-impact-analysis/SKILL.md",
+      "source_location": "L47",
+      "weight": 1.0,
+      "source": "gitnexus_impact_analysis_skill_impact_analysis_with_gitnexus",
+      "target": "gitnexus_impact_analysis_skill_risk_assessment",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-impact-analysis/SKILL.md",
+      "source_location": "L56",
+      "weight": 1.0,
+      "source": "gitnexus_impact_analysis_skill_impact_analysis_with_gitnexus",
+      "target": "gitnexus_impact_analysis_skill_tools",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-impact-analysis/SKILL.md",
+      "source_location": "L86",
+      "weight": 1.0,
+      "source": "gitnexus_impact_analysis_skill_impact_analysis_with_gitnexus",
+      "target": "gitnexus_impact_analysis_skill_example_what_breaks_if_i_change_validateuser",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-impact-analysis/SKILL.md",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "gitnexus_impact_analysis_skill_workflow",
+      "target": "gitnexus_impact_analysis_skill_codeblock_1",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-impact-analysis/SKILL.md",
+      "source_location": "L30",
+      "weight": 1.0,
+      "source": "gitnexus_impact_analysis_skill_checklist",
+      "target": "gitnexus_impact_analysis_skill_codeblock_2",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-impact-analysis/SKILL.md",
+      "source_location": "L60",
+      "weight": 1.0,
+      "source": "gitnexus_impact_analysis_skill_tools",
+      "target": "gitnexus_impact_analysis_skill_codeblock_3",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-impact-analysis/SKILL.md",
+      "source_location": "L78",
+      "weight": 1.0,
+      "source": "gitnexus_impact_analysis_skill_tools",
+      "target": "gitnexus_impact_analysis_skill_codeblock_4",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-impact-analysis/SKILL.md",
+      "source_location": "L88",
+      "weight": 1.0,
+      "source": "gitnexus_impact_analysis_skill_example_what_breaks_if_i_change_validateuser",
+      "target": "gitnexus_impact_analysis_skill_codeblock_5",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "claude_skills_gitnexus_gitnexus_refactoring_skill_md",
+      "target": "gitnexus_refactoring_skill_refactoring_with_gitnexus",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "gitnexus_refactoring_skill_refactoring_with_gitnexus",
+      "target": "gitnexus_refactoring_skill_when_to_use",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "gitnexus_refactoring_skill_refactoring_with_gitnexus",
+      "target": "gitnexus_refactoring_skill_workflow",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L27",
+      "weight": 1.0,
+      "source": "gitnexus_refactoring_skill_refactoring_with_gitnexus",
+      "target": "gitnexus_refactoring_skill_checklists",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L62",
+      "weight": 1.0,
+      "source": "gitnexus_refactoring_skill_refactoring_with_gitnexus",
+      "target": "gitnexus_refactoring_skill_tools",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L97",
+      "weight": 1.0,
+      "source": "gitnexus_refactoring_skill_refactoring_with_gitnexus",
+      "target": "gitnexus_refactoring_skill_risk_rules",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L106",
+      "weight": 1.0,
+      "source": "gitnexus_refactoring_skill_refactoring_with_gitnexus",
+      "target": "gitnexus_refactoring_skill_example_rename_validateuser_to_authenticateuser",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "gitnexus_refactoring_skill_workflow",
+      "target": "gitnexus_refactoring_skill_codeblock_1",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L29",
+      "weight": 1.0,
+      "source": "gitnexus_refactoring_skill_checklists",
+      "target": "gitnexus_refactoring_skill_rename_symbol",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L39",
+      "weight": 1.0,
+      "source": "gitnexus_refactoring_skill_checklists",
+      "target": "gitnexus_refactoring_skill_extract_module",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L50",
+      "weight": 1.0,
+      "source": "gitnexus_refactoring_skill_checklists",
+      "target": "gitnexus_refactoring_skill_split_function_service",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L31",
+      "weight": 1.0,
+      "source": "gitnexus_refactoring_skill_rename_symbol",
+      "target": "gitnexus_refactoring_skill_codeblock_2",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L41",
+      "weight": 1.0,
+      "source": "gitnexus_refactoring_skill_extract_module",
+      "target": "gitnexus_refactoring_skill_codeblock_3",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L52",
+      "weight": 1.0,
+      "source": "gitnexus_refactoring_skill_split_function_service",
+      "target": "gitnexus_refactoring_skill_codeblock_4",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L66",
+      "weight": 1.0,
+      "source": "gitnexus_refactoring_skill_tools",
+      "target": "gitnexus_refactoring_skill_codeblock_5",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L75",
+      "weight": 1.0,
+      "source": "gitnexus_refactoring_skill_tools",
+      "target": "gitnexus_refactoring_skill_codeblock_6",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L83",
+      "weight": 1.0,
+      "source": "gitnexus_refactoring_skill_tools",
+      "target": "gitnexus_refactoring_skill_codeblock_7",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L92",
+      "weight": 1.0,
+      "source": "gitnexus_refactoring_skill_tools",
+      "target": "gitnexus_refactoring_skill_codeblock_8",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L108",
+      "weight": 1.0,
+      "source": "gitnexus_refactoring_skill_example_rename_validateuser_to_authenticateuser",
+      "target": "gitnexus_refactoring_skill_codeblock_9",
+      "confidence_score": 1.0
+    }
+  ],
+  "hyperedges": [],
+  "built_at_commit": "0f6eb99fa46080f6ffb1afce51e25826558d989d"
+}
