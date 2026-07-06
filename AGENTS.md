@@ -1,7 +1,7 @@
 <!-- gitnexus:start -->
 # GitNexus — Code Intelligence
 
-This project is indexed by GitNexus as **Tool-Agent** (66 symbols, 61 relationships, 0 execution flows). Use the GitNexus MCP tools to understand code, assess impact, and navigate safely.
+This project is indexed by GitNexus as **Tool-Agent** (85 symbols, 78 relationships, 0 execution flows). Use the GitNexus MCP tools to understand code, assess impact, and navigate safely.
 
 > Index stale? Run `node .gitnexus/run.cjs analyze` from the project root — it auto-selects an available runner. No `.gitnexus/run.cjs` yet? `npx gitnexus analyze` (npm 11 crash → `npm i -g gitnexus`; #1939).
 
@@ -71,8 +71,16 @@ This project has a team of agents and a set of skills that work together:
 
 | Command | Usage | What it does |
 |---------|-------|-------------|
-| `/reindex` | `opencode run reindex` | Reindex both GitNexus and Graphify |
+| `/setup` | `opencode run setup` | Fresh-clone setup — installs GitNexus + Graphify, indexes the project |
+| `/reindex` | `opencode run reindex` | Reindex both GitNexus and Graphify (auto-installs missing tools) |
 | `/graph` | `opencode run graph "query"` | Query the knowledge graph |
+
+## Always Do (Tool Availability)
+
+Before using any GitNexus or Graphify tool, verify it is available:
+- **GitNexus MCP tools** — try running `impact()` or `context()`. If the tool is missing, run `scripts/setup.ps1` to install.
+- **Graphify CLI** — run `graphify --version`. If not found, run `uv tool install graphifyy`.
+- **Knowledge graph** — check `graphify-out/graph.json` exists. If not, run `graphify update .` (code-only, no API needed).
 
 <!-- graphify:start -->
 # Graphify — Knowledge Graph
